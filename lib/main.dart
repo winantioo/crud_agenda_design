@@ -11,8 +11,17 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Agenda App',
-      theme: ThemeData(primarySwatch: Colors.teal),
+      theme: ThemeData(
+        brightness: Brightness.dark,
+        scaffoldBackgroundColor: const Color(0xFF1A1A1A),
+        colorScheme: const ColorScheme.dark(
+          primary: Colors.tealAccent,
+          secondary: Colors.tealAccent,
+        ),
+        useMaterial3: false,
+      ),
       home: const AgendaList(),
     );
   }
